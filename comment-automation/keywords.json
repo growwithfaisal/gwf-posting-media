@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "account": "grow_with_faisal",
+  "ig_user_id": "27742123848760842",
+  "updated": "2026-12-08",
+  "timezone": "Asia/Dubai",
+  "public_reply": "Sent! Check your DMs 📩",
+  "dm_template": "Sending this automatically — here's your free {title}:\n\n{url}\n\nIf the link doesn't open, copy and paste it into your browser.",
+  "notes": "STRICT PER-POST: a keyword fires ONLY on comments whose media id is in its media_ids (put BOTH the reel and carousel media_id when both carry the CTA). Empty media_ids = never fires (no any-post fallback). Whole-word, case-insensitive. Optional per-keyword dm_text overrides dm_template; optional public_reply overrides the shared one. Items whose url/dm_text has no real link or contains PLACEHOLDER never fire. After editing, mirror to Blob: node /workspace/ig_comments/scripts/append-keyword.mjs ... --upload (or redeploy the Worker to bundle).",
+  "items": [
+    {
+      "id": "carousel01-settings",
+      "day": 0,
+      "date": "2026-11-22",
+      "keyword": "SETTINGS",
+      "title": "export settings checklist",
+      "item": "One-page Instagram export checklist",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/settings_checklist.pdf",
+      "media_ids": [
+        "17895962031684593"
+      ]
+    },
+    {
+      "id": "week1-day01-free",
+      "day": 1,
+      "date": "2026-11-23",
+      "keyword": "FREE",
+      "title": "free editor comparison",
+      "item": "One-page free editor comparison",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week1-day01-lead_magnet.pdf",
+      "media_ids": [
+        "17984839401131871"
+      ]
+    },
+    {
+      "id": "week1-day02-stack",
+      "day": 2,
+      "date": "2026-11-24",
+      "keyword": "STACK",
+      "title": "creator stack checklist",
+      "item": "Free creator stack checklist with every link",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week1-day02-lead_magnet.pdf",
+      "media_ids": [
+        "17920488723264586"
+      ]
+    },
+    {
+      "id": "week1-day03-iphone",
+      "day": 3,
+      "date": "2026-11-25",
+      "keyword": "IPHONE",
+      "title": "iPhone video settings cheat sheet",
+      "item": "One-page iPhone video settings cheat sheet",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week1-day03-lead_magnet.pdf",
+      "media_ids": [
+        "17971927865980379"
+      ]
+    },
+    {
+      "id": "week1-day04-mask",
+      "day": 4,
+      "date": "2026-11-26",
+      "keyword": "MASK",
+      "title": "object-mask recipes",
+      "item": "Step-by-step object-mask recipes (all three)",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week1-day04-lead_magnet.pdf",
+      "media_ids": [
+        "17883875406547731"
+      ]
+    },
+    {
+      "id": "week1-day05-upgrade",
+      "day": 5,
+      "date": "2026-11-27",
+      "keyword": "UPGRADE",
+      "title": "pre-shoot checklist",
+      "item": "Pre-shoot checklist",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week1-day05-lead_magnet.pdf",
+      "media_ids": [
+        "17997278676116174"
+      ]
+    },
+    {
+      "id": "week1-day06-setup",
+      "day": 6,
+      "date": "2026-11-28",
+      "keyword": "SETUP",
+      "title": "tabletop product setup diagram",
+      "item": "tabletop product setup diagram",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week1-day06-lead_magnet.pdf",
+      "media_ids": [
+        "17969628393231990"
+      ]
+    },
+    {
+      "id": "week1-day07-resolve",
+      "day": 7,
+      "date": "2026-11-29",
+      "keyword": "RESOLVE",
+      "title": "DaVinci Resolve free vs Studio list",
+      "item": "Full DaVinci Resolve free vs Studio list",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week1-day07-lead_magnet.pdf",
+      "media_ids": [
+        "17977590377947905"
+      ]
+    },
+    {
+      "id": "day8-hook",
+      "day": 8,
+      "date": "2026-11-30",
+      "keyword": "HOOK",
+      "title": "hook breakdown sheet",
+      "item": "One-page hook breakdown sheet",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day08-lead_magnet.pdf",
+      "media_ids": [
+        "18030861599864442",
+        "18040814303853597"
+      ]
+    },
+    {
+      "id": "day9-screen",
+      "day": 9,
+      "date": "2026-12-01",
+      "keyword": "SCREEN",
+      "title": "Sidecar setup checklist",
+      "item": "One-page Sidecar setup checklist",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day09-lead_magnet.pdf",
+      "media_ids": [
+        "17899474707614899",
+        "17919030858556709"
+      ]
+    },
+    {
+      "id": "day10-transfer",
+      "day": null,
+      "date": null,
+      "keyword": "TRANSFER",
+      "title": "transfer",
+      "item": "transfer",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day10-lead_magnet.pdf",
+      "media_ids": [
+        "18117014575873765",
+        "17957846631335321"
+      ]
+    },
+    {
+      "id": "day11-pocket",
+      "day": 11,
+      "date": "2026-12-03",
+      "keyword": "POCKET",
+      "title": "Pocket 4 vs 4P spec sheet",
+      "item": "One-page side-by-side spec sheet",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day11-lead_magnet.pdf",
+      "media_ids": [
+        "18649288219063782",
+        "18659292811052042"
+      ]
+    },
+    {
+      "id": "day11-link",
+      "day": 11,
+      "date": "2026-12-03",
+      "keyword": "LINK",
+      "title": "DJI Pocket 4 + 4P official spec pages",
+      "item": "Both official DJI spec page links (no affiliate links)",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day11-link_pages.pdf",
+      "media_ids": [
+        "18649288219063782",
+        "18659292811052042"
+      ]
+    },
+    {
+      "id": "day12-grade",
+      "day": 12,
+      "date": "2026-12-04",
+      "keyword": "GRADE",
+      "title": "S-curve cheat sheet",
+      "item": "One-page S-curve cheat sheet",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day12-lead_magnet.pdf",
+      "media_ids": [
+        "18362297047220622",
+        "18159046492545427"
+      ]
+    },
+    {
+      "id": "day13-upload",
+      "day": 13,
+      "date": "2026-12-05",
+      "keyword": "UPLOAD",
+      "title": "upload settings sheet",
+      "item": "One-page TikTok + Shorts upload settings sheet",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day13-lead_magnet.pdf",
+      "media_ids": []
+    },
+    {
+      "id": "day14-mic",
+      "day": 14,
+      "date": "2026-12-06",
+      "keyword": "MIC",
+      "title": "lav placement guide",
+      "item": "One-page lav mic placement guide",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day14-lead_magnet.pdf",
+      "media_ids": [
+        "17948723979385121",
+        "17975110737184292"
+      ]
+    },
+    {
+      "id": "bonus-2026-11-26-edit",
+      "day": 0,
+      "date": "2026-11-26",
+      "keyword": "EDIT",
+      "title": "AI video editing workflow",
+      "item": "Free AI video editing workflow (one page)",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/bonus-edit-lead_magnet.pdf",
+      "media_ids": [
+        "18134795842793710",
+        "18111431575962029"
+      ]
+    },
+    {
+      "id": "bonus-2026-11-27-movavi",
+      "day": 0,
+      "date": "2026-11-27",
+      "keyword": "MOVAVI",
+      "title": "15% Movavi coupon (code PTNAFFDIS011126ALLAFS15, yearly plans, valid until 15 Dec 2026) and my affiliate link (#ad, I earn a commission if you buy)",
+      "item": "Movavi affiliate link + 15% coupon PTNAFFDIS011126ALLAFS15",
+      "url": "https://www.mvvitrk.com/click?pid=6517&offer_id=1",
+      "media_ids": []
+    },
+    {
+      "id": "day15-outlier",
+      "day": 15,
+      "date": "2026-12-07",
+      "keyword": "OUTLIER",
+      "title": "outlier checklist",
+      "item": "One-page outlier checklist",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day15-lead_magnet.pdf",
+      "media_ids": []
+    },
+    {
+      "id": "day16-reframe",
+      "day": 16,
+      "date": "2026-12-08",
+      "keyword": "REFRAME",
+      "title": "auto-reframe menu paths",
+      "item": "One-page auto-reframe menu paths for four editors",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day16-lead_magnet.pdf",
+      "media_ids": []
+    },
+    {
+      "id": "day17-insights",
+      "day": 17,
+      "date": "2026-12-09",
+      "keyword": "INSIGHTS",
+      "title": "best-hour steps",
+      "item": "One-page best-hour steps",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day17-lead_magnet.pdf",
+      "media_ids": []
+    },
+    {
+      "id": "day18-real",
+      "day": 18,
+      "date": "2026-12-10",
+      "keyword": "REAL",
+      "title": "follower red-flag list",
+      "item": "One-page follower red-flag list",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day18-lead_magnet.pdf",
+      "media_ids": []
+    },
+    {
+      "id": "day19-cuts",
+      "day": 19,
+      "date": "2026-12-11",
+      "keyword": "CUTS",
+      "title": "list of 5 more cuts",
+      "item": "One-page list of 5 more cuts to try",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day19-lead_magnet.pdf",
+      "media_ids": []
+    },
+    {
+      "id": "day20-move",
+      "day": 20,
+      "date": "2026-12-12",
+      "keyword": "MOVE",
+      "title": "camera-move shot list",
+      "item": "One-page camera-move shot list",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day20-lead_magnet.pdf",
+      "media_ids": []
+    },
+    {
+      "id": "day21-export",
+      "day": 21,
+      "date": "2026-12-13",
+      "keyword": "EXPORT",
+      "title": "export presets for Premiere and Resolve",
+      "item": "One-page export presets for Premiere and Resolve",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day21-lead_magnet.pdf",
+      "media_ids": []
+    },
+    {
+      "id": "day22-controls",
+      "day": 22,
+      "date": "2026-12-14",
+      "keyword": "CONTROLS",
+      "title": "iOS 27 Camera controls steps",
+      "item": "One-page iOS 27 Camera controls steps (six dots, Edit, minus to hide, tap to add, Done, Reset to Essentials) and which controls are iPhone 18 Pro only",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day22-lead_magnet.pdf",
+      "media_ids": [],
+      "dm_text": "Here's your iOS 27 Camera controls steps:\n\n1. Open Camera and tap the six dots, bottom right\n2. Tap Edit, top left\n3. Tap the minus to hide a control, tap one to add it, then Done\n\nReset to Essentials brings the defaults back.\n\nEvery iPhone on iOS 27 gets this. The four Pro controls (aperture, shutter speed, white balance, histogram) are iPhone 18 Pro and Pro Max only.\n\nFull page: https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day22-lead_magnet.pdf\n\nIf the link doesn't open, copy and paste it into your browser."
+    },
+    {
+      "id": "day23-skip",
+      "day": 23,
+      "date": "2026-12-15",
+      "keyword": "SKIP",
+      "title": "tap-by-tap Insights guide",
+      "item": "One-page tap-by-tap guide: Profile, then Reels, then tap a reel, then View insights; where skip rate / average watch time / shares sit; and how to work out shares per reach",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day23-lead_magnet.pdf",
+      "media_ids": [],
+      "dm_text": "Here's how to find the 3 numbers I check on every reel:\n\n1. Open your profile\n2. Tap the Reels tab\n3. Tap a reel\n4. Tap View insights\n\nIn Insights, look for skip rate, average watch time, and shares.\nSends per reach = shares divided by accounts reached.\n\nInstagram doesn't publish a \"good\" skip rate, so compare against your own reels.\n\nFull page: https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day23-lead_magnet.pdf\n\nIf the link doesn't open, copy and paste it into your browser."
+    },
+    {
+      "id": "day24-pauses",
+      "day": 24,
+      "date": "2026-12-16",
+      "keyword": "PAUSES",
+      "title": "list of the 3 ways to cut pauses",
+      "item": "One-page list of the 3 ways: the Resolve 20.2 menu path and its settings; the Auto Editor install and its one command; the CapCut desktop path with the Pro badge caveat",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day24-lead_magnet.pdf",
+      "media_ids": [],
+      "dm_text": "Here are the 3 ways to cut pauses, for free:\n\n1) DaVinci Resolve (free, 20.2 or newer)\nSelect the clip, then Clip › Audio Operations › Ripple Delete Silence. Set Threshold, Pre Head, Post Tail, and Minimum to Trip, then hit Remove. There's also a Cross fade audio toggle.\n\n2) Auto Editor (free, open source)\npip install auto-editor\nauto-editor clip.mp4\n\n3) CapCut desktop\nRemove filler words › Pauses. Some versions put this behind Pro, so check for a Pro badge first.\n\nFull page: https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day24-lead_magnet.pdf\n\nIf the link doesn't open, copy and paste it into your browser."
+    },
+    {
+      "id": "day26-sfx",
+      "day": 26,
+      "date": "2026-12-18",
+      "keyword": "SFX",
+      "title": "free SFX libraries and licence checks",
+      "item": "One-page list: Pixabay, Mixkit, Freesound (with how to filter Freesound to CC0) plus the one-line licence summary for each",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day26-lead_magnet.pdf",
+      "media_ids": [],
+      "dm_text": "Here are the 3 free sound effect libraries, and the licence check for each:\n\n• Pixabay — free, credit not needed. Don't resell a sound on its own.\n  https://pixabay.com/service/license-summary/\n\n• Mixkit — free SFX licence, fine for commercial work. Attribution appreciated but not required.\n  https://mixkit.co/license/modal/sfxFree/\n  https://mixkit.co/free-sound-effects/\n\n• Freesound — every sound has its own licence. Filter for CC0 (use it how you like). CC BY means credit the creator. CC BY-NC means no commercial use.\n  https://freesound.org/help/faq/\n\nAlways read the licence on the sound's own page before you download.\n\nFull page: https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day26-lead_magnet.pdf\n\nIf the link doesn't open, copy and paste it into your browser."
+    },
+    {
+      "id": "day27-onetake",
+      "day": 27,
+      "date": "2026-12-19",
+      "keyword": "ONETAKE",
+      "title": "one-take planning sheet",
+      "item": "One-take planning sheet (marks, path, step-count timing, end-mark check)",
+      "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day27-lead_magnet.pdf",
+      "media_ids": [],
+      "dm_text": "Here's your one-take planning sheet. Make these 3 decisions before you record:\n\n1. Marks — tape your start and your stop\n2. Path — walk it once with no camera\n3. Timing — count your steps between moments, then hit each moment on the same count, every take\n\nEnd-mark check: you'll want to rush the last few steps. Slow down, land on the tape, hold still, then cut.\n\nFull page: https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week4-day27-lead_magnet.pdf\n\nIf the link doesn't open, copy and paste it into your browser."
+    },
+    {
+      "id": "day28-score",
+      "day": 28,
+      "date": "2026-12-20",
+      "keyword": "SCORE",
+      "title": "week-3 scorecard",
+      "item": "One-page week-3 scorecard (every reel's skip, average watch, shares, keyword comments from the 20 Dec pull)",
+      "url": "PLACEHOLDER_NEEDS_HOSTED_LINK",
+      "media_ids": []
+    }
+  ]
+}
