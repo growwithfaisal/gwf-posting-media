@@ -190,7 +190,10 @@
       "title": "upload settings sheet",
       "item": "One-page TikTok + Shorts upload settings sheet",
       "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week2-day13-lead_magnet.pdf",
-      "media_ids": ["18294386674293992", "18139616041676898"]
+      "media_ids": [
+        "18294386674293992",
+        "18139616041676898"
+      ]
     },
     {
       "id": "day14-mic",
@@ -237,7 +240,8 @@
       "item": "One-page outlier checklist",
       "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day15-lead_magnet.pdf",
       "media_ids": [
-        "18116891155879356", "17979559037940521"
+        "18116891155879356",
+        "17979559037940521"
       ]
     },
     {
@@ -248,7 +252,9 @@
       "title": "auto-reframe menu paths",
       "item": "One-page auto-reframe menu paths for four editors",
       "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day16-lead_magnet.pdf",
-      "media_ids": ["18322429552303391"]
+      "media_ids": [
+        "18322429552303391"
+      ]
     },
     {
       "id": "day17-insights",
@@ -258,7 +264,9 @@
       "title": "best-hour steps",
       "item": "One-page best-hour steps",
       "url": "https://growwithfaisal.github.io/gwf-posting-media/comment-automation/pdfs/week3-day17-lead_magnet.pdf",
-      "media_ids": []
+      "media_ids": [
+        "18103093919399858"
+      ]
     },
     {
       "id": "day18-real",
