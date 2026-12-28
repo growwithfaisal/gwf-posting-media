@@ -2,7 +2,7 @@
   "version": 1,
   "account": "grow_with_faisal",
   "ig_user_id": "27742123848760842",
-  "updated": "2026-12-08",
+  "updated": "2026-12-28",
   "timezone": "Asia/Dubai",
   "public_reply": "Sent! Check your DMs 📩",
   "dm_template": "Sending this automatically — here's your free {title}:\n\n{url}\n\nIf the link doesn't open, copy and paste it into your browser.",
@@ -371,6 +371,16 @@
       "title": "week-3 scorecard",
       "item": "One-page week-3 scorecard (every reel's skip, average watch, shares, keyword comments from the 20 Dec pull)",
       "url": "PLACEHOLDER_NEEDS_HOSTED_LINK",
+      "media_ids": []
+    },
+    {
+      "id": "cinetone-ugc-tone",
+      "date": "2026-12-28",
+      "keyword": "TONE",
+      "title": "CineTone",
+      "item": "CineTone offline Mac plugin for DaVinci Resolve Free and Studio",
+      "url": "https://faisalahmedcoach.com/",
+      "dm_text": "Here is CineTone: https://faisalahmedcoach.com/ It is $20 once, offline for Mac, and works in DaVinci Resolve Free and Studio.",
       "media_ids": []
     }
   ]
